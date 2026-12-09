@@ -1,4 +1,4 @@
-Links to Lookerstudio Dashboards
+Links to Data Studio Dashboards - deprecated
 
 https://lookerstudio.google.com/reporting/7d337d79-f16a-4040-a6c4-80820e13bb62/page/JSNpF
 
